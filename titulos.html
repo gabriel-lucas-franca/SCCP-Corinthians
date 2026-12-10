@@ -1,0 +1,721 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Títulos | Fiel Torcida</title>
+    <link rel="icon" href="img/icon_cor.png">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS do projeto -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            background-color: #f4f4f4;
+            color: #171717;
+        }
+
+        .navbar {
+            background-color: #111;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+        }
+
+        .page-header {
+            background:
+                linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.75)),
+                url("img/corinthians-banner.jfif") center/cover;
+            color: white;
+            padding: 90px 20px;
+            text-align: center;
+        }
+
+        .titulo-secao {
+            border-left: 5px solid #111;
+            padding-left: 12px;
+            font-weight: bold;
+        }
+
+        .card-conquista {
+            height: 100%;
+            border: 1px solid #222;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: .3s;
+        }
+
+        .card-conquista:hover {
+            transform: translateY(-6px);
+        }
+
+        .card-conquista img {
+            height: 190px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .ano {
+            font-size: 14px;
+            color: #666;
+            font-weight: bold;
+        }
+
+        .destaque {
+            background-color: #171717;
+            color: white;
+            border-radius: 10px;
+            padding: 30px;
+        }
+
+        footer {
+            background-color: #111;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        /* TABELA DO BRASILEIRÃO */
+        .tabela-brasileirao {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0,0,0,.08);
+        }
+
+        .tabela-brasileirao th {
+            background-color: #111;
+            color: white;
+            white-space: nowrap;
+        }
+
+        .tabela-brasileirao td {
+            vertical-align: middle;
+            white-space: nowrap;
+        }
+
+        .linha-corinthians td {
+            background-color: #dedede;
+            font-weight: bold;
+            border-top: 2px solid #111;
+            border-bottom: 2px solid #111;
+        }
+
+        .linha-rebaixamento td {
+            background-color: #f8d7da;
+        }
+
+        .posicao {
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">FIEL TORCIDA</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Abrir menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Início</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="sobre.html">História</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="socio.html">Sócio-torcedor</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle active"
+                        href="#"
+                        role="button"
+                        data-bs-toggle="dropdown"
+                        aria-expanded="false">
+                        Explore o Timão
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a class="dropdown-item active" href="titulos.html">Títulos</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="idolos.html">Ídolos</a>
+                        </li>
+                        <li>
+                            <a class="dropdown-item" href="galeria.html">Galeria</a>
+                        </li>
+                    </ul>
+                </li>
+
+            </ul>
+
+            <div class="btn-group ms-lg-3" role="group">
+                <a href="index.html" class="btn btn-outline-light btn-sm">Início</a>
+                <a href="socio.html" class="btn btn-light btn-sm">Seja Fiel</a>
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+<!-- CABEÇALHO -->
+<header class="page-header">
+    <div class="container">
+        <h1 class="display-4 fw-bold">Nossas Conquistas</h1>
+        <p class="lead">
+            Uma história de títulos, superação e glórias.
+        </p>
+    </div>
+</header>
+
+<main class="container my-5">
+
+    <!-- INTRODUÇÃO -->
+    <section class="mb-5">
+        <h2 class="titulo-secao mb-3">A grandeza do Timão</h2>
+
+        <p>
+            Ao longo de sua história, o Sport Club Corinthians Paulista
+            conquistou importantes títulos no futebol brasileiro,
+            sul-americano e mundial.
+        </p>
+
+        <p>
+            Cada conquista representa a dedicação dos jogadores,
+            o trabalho das equipes e a paixão de milhões de torcedores.
+        </p>
+    </section>
+
+    <!-- CARDS DE TÍTULOS -->
+    <section class="mb-5">
+
+        <h2 class="titulo-secao mb-4">Principais conquistas</h2>
+
+        <div class="row g-4">
+
+            <!-- CARD 1: MUNDIAL 2000 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card-conquista shadow-sm">
+
+                    <img src="img/mundial2000.jpg"
+                        alt="Torcida comemorando o título mundial de 2000">
+
+                    <div class="p-4">
+                        <span class="ano">2000</span>
+                        <h5 class="mt-2">Mundial de Clubes</h5>
+
+                        <p>
+                            O Corinthians conquistou seu primeiro título
+                            mundial em 2000, após vencer o Vasco da Gama
+                            na disputa por pênaltis.
+                        </p>
+
+                        <button class="btn btn-dark"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalConquista"
+                            data-bs-title="Primeiro título mundial do Corinthians"
+                            data-titulo="Mundial de Clubes de 2000"
+                            data-texto="Em 2000, o Corinthians conquistou seu primeiro título mundial. A decisão foi disputada contra o Vasco da Gama, no Maracanã, e terminou empatada. O Timão venceu nos pênaltis e entrou para a história do futebol mundial.">
+                            Saiba mais
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CARD 2: LIBERTADORES -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card-conquista shadow-sm">
+
+                    <img src="img/libertadores.webp"
+                        alt="Comemoração da conquista da Libertadores">
+
+                    <div class="p-4">
+                        <span class="ano">2012</span>
+                        <h5 class="mt-2">Libertadores</h5>
+
+                        <p>
+                            O Timão conquistou sua primeira Copa Libertadores
+                            de forma invicta, vencendo o Boca Juniors
+                            na grande decisão.
+                        </p>
+
+                        <button class="btn btn-dark"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalConquista"
+                            data-bs-title="Conquista invicta da Libertadores em 2012"
+                            data-titulo="Libertadores de 2012"
+                            data-texto="O Corinthians conquistou sua primeira Copa Libertadores em 2012, com uma campanha invicta. Na final, enfrentou o Boca Juniors. Depois de empatar na Argentina, venceu por 2 a 0 no Pacaembu, garantindo o título continental.">
+                            Saiba mais
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CARD 3: BRASILEIRÃO -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card-conquista shadow-sm">
+
+                    <img src="img/brasileirao.jpg"
+                        alt="Comemoração do Corinthians">
+
+                    <div class="p-4">
+                        <span class="ano">1990, 1998, 1999, 2005, 2011, 2015 e 2017</span>
+                        <h5 class="mt-2">Campeonato Brasileiro</h5>
+
+                        <p>
+                            O Corinthians conquistou sete vezes o Campeonato
+                            Brasileiro, consolidando sua força no futebol nacional.
+                        </p>
+
+                        <button class="btn btn-dark"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalConquista"
+                            data-bs-title="Sete conquistas nacionais"
+                            data-titulo="Campeonato Brasileiro"
+                            data-texto="O Corinthians conquistou o Campeonato Brasileiro em sete temporadas: 1990, 1998, 1999, 2005, 2011, 2015 e 2017. Essas conquistas marcaram diferentes gerações de torcedores e consolidaram a presença do clube entre os grandes do futebol brasileiro.">
+                            Saiba mais
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CARD 4: COPA DO BRASIL -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card-conquista shadow-sm">
+
+                    <img src="img/copadobrasil.jpg"
+                        alt="Comemoração de título da Copa do Brasil">
+
+                    <div class="p-4">
+                        <span class="ano">1995, 2002, 2009 e 2025</span>
+                        <h5 class="mt-2">Copa do Brasil</h5>
+
+                        <p>
+                            O clube conquistou quatro vezes a Copa do Brasil,
+                            levantando a taça em 1995, 2002, 2009 e 2025.
+                        </p>
+
+                        <button class="btn btn-dark"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalConquista"
+                            data-bs-title="Quatro conquistas da Copa do Brasil"
+                            data-titulo="Copa do Brasil"
+                            data-texto="A Copa do Brasil faz parte da história de conquistas do Corinthians. O clube levantou a taça nas edições de 1995, 2002, 2009 e 2025, construindo campanhas marcantes na competição nacional.">
+                            Saiba mais
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CARD 5: PAULISTA -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card-conquista shadow-sm">
+
+                    <img src="img/paulista.jpg"
+                        alt="Comemoração de título do Campeonato Paulista">
+
+                    <div class="p-4">
+                        <span class="ano">Diversas temporadas</span>
+                        <h5 class="mt-2">Campeonato Paulista</h5>
+
+                        <p>
+                            O Corinthians possui uma longa trajetória
+                            de conquistas estaduais e rivalidades históricas,
+                            sendo um dos maiores campeões paulistas.
+                        </p>
+
+                        <button class="btn btn-dark"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalConquista"
+                            data-bs-title="Conquistas estaduais do Timão"
+                            data-titulo="Campeonato Paulista"
+                            data-texto="O Campeonato Paulista é uma das competições mais tradicionais da história do Corinthians. Ao longo das décadas, o clube conquistou diversos títulos estaduais, protagonizando grandes decisões e clássicos marcantes.">
+                            Saiba mais
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- CARD 6: MUNDIAL 2012 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="card-conquista shadow-sm">
+
+                    <img src="img/mundial2012.jpg"
+                        alt="Comemoração do título mundial de 2012">
+
+                    <div class="p-4">
+                        <span class="ano">2012</span>
+                        <h5 class="mt-2">Bicampeonato Mundial</h5>
+
+                        <p>
+                            Em 2012, o Corinthians venceu o Chelsea por 1 a 0,
+                            com gol de Paolo Guerrero, e conquistou seu
+                            segundo título mundial.
+                        </p>
+
+                        <button class="btn btn-dark"
+                            data-bs-toggle="modal"
+                            data-bs-target="#modalConquista"
+                            data-bs-title="O segundo título mundial do Corinthians"
+                            data-titulo="Mundial de Clubes de 2012"
+                            data-texto="Em 16 de dezembro de 2012, o Corinthians enfrentou o Chelsea na final do Mundial de Clubes da FIFA, no Japão. Com gol de Paolo Guerrero, o Timão venceu por 1 a 0 e conquistou seu segundo título mundial.">
+                            Saiba mais
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CLASSIFICAÇÃO FINAL DO BRASILEIRÃO 2026 -->
+    <section class="mb-5">
+
+        <h2 class="titulo-secao mb-3">
+            Brasileirão 2026 – Classificação final
+        </h2>
+
+        <p class="mb-4">
+            Confira a classificação definitiva do Campeonato Brasileiro
+            após a realização das 38 rodadas da competição.
+        </p>
+
+        <div class="table-responsive tabela-brasileirao">
+
+            <table class="table table-hover table-striped mb-0">
+
+                <thead>
+                    <tr>
+                        <th>Pos.</th>
+                        <th>Clube</th>
+                        <th>Pts</th>
+                        <th>J</th>
+                        <th>V</th>
+                        <th>E</th>
+                        <th>D</th>
+                        <th>GP</th>
+                        <th>GC</th>
+                        <th>SG</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td class="posicao">1º</td>
+                        <td>Flamengo</td>
+                        <td>82</td><td>38</td><td>24</td><td>10</td><td>4</td>
+                        <td>76</td><td>33</td><td>+43</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">2º</td>
+                        <td>Palmeiras</td>
+                        <td>75</td><td>38</td><td>21</td><td>12</td><td>5</td>
+                        <td>65</td><td>30</td><td>+35</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">3º</td>
+                        <td>Cruzeiro</td>
+                        <td>72</td><td>38</td><td>22</td><td>6</td><td>10</td>
+                        <td>63</td><td>52</td><td>+11</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">4º</td>
+                        <td>Fluminense</td>
+                        <td>63</td><td>38</td><td>18</td><td>9</td><td>11</td>
+                        <td>58</td><td>45</td><td>+13</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">5º</td>
+                        <td>Bahia</td>
+                        <td>60</td><td>38</td><td>16</td><td>12</td><td>10</td>
+                        <td>54</td><td>48</td><td>+6</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">6º</td>
+                        <td>Athletico-PR</td>
+                        <td>58</td><td>38</td><td>16</td><td>10</td><td>12</td>
+                        <td>57</td><td>51</td><td>+6</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">7º</td>
+                        <td>Santos</td>
+                        <td>56</td><td>38</td><td>15</td><td>11</td><td>12</td>
+                        <td>58</td><td>53</td><td>+5</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">8º</td>
+                        <td>Red Bull Bragantino</td>
+                        <td>53</td><td>38</td><td>15</td><td>8</td><td>15</td>
+                        <td>48</td><td>43</td><td>+5</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">9º</td>
+                        <td>Vasco</td>
+                        <td>53</td><td>38</td><td>15</td><td>8</td><td>15</td>
+                        <td>52</td><td>52</td><td>0</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">10º</td>
+                        <td>Atlético-MG</td>
+                        <td>52</td><td>38</td><td>14</td><td>10</td><td>14</td>
+                        <td>46</td><td>45</td><td>+1</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">11º</td>
+                        <td>São Paulo</td>
+                        <td>49</td><td>38</td><td>13</td><td>10</td><td>15</td>
+                        <td>44</td><td>43</td><td>+1</td>
+                    </tr>
+                    <tr class="linha-corinthians">
+                        <td class="posicao">12º</td>
+                        <td>⚫⚪ Corinthians</td>
+                        <td>47</td><td>38</td><td>12</td><td>11</td><td>15</td>
+                        <td>47</td><td>44</td><td>+3</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">13º</td>
+                        <td>Coritiba</td>
+                        <td>47</td><td>38</td><td>12</td><td>11</td><td>15</td>
+                        <td>44</td><td>55</td><td>-11</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">14º</td>
+                        <td>Vitória</td>
+                        <td>44</td><td>38</td><td>12</td><td>8</td><td>18</td>
+                        <td>44</td><td>60</td><td>-16</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">15º</td>
+                        <td>Mirassol</td>
+                        <td>44</td><td>38</td><td>11</td><td>11</td><td>16</td>
+                        <td>42</td><td>50</td><td>-8</td>
+                    </tr>
+                    <tr>
+                        <td class="posicao">16º</td>
+                        <td>Grêmio</td>
+                        <td>44</td><td>38</td><td>11</td><td>11</td><td>16</td>
+                        <td>42</td><td>50</td><td>-8</td>
+                    </tr>
+                    <tr class="linha-rebaixamento">
+                        <td class="posicao">17º</td>
+                        <td>Botafogo</td>
+                        <td>43</td><td>38</td><td>11</td><td>10</td><td>17</td>
+                        <td>48</td><td>64</td><td>-16</td>
+                    </tr>
+                    <tr class="linha-rebaixamento">
+                        <td class="posicao">18º</td>
+                        <td>Internacional</td>
+                        <td>41</td><td>38</td><td>10</td><td>11</td><td>17</td>
+                        <td>44</td><td>52</td><td>-8</td>
+                    </tr>
+                    <tr class="linha-rebaixamento">
+                        <td class="posicao">19º</td>
+                        <td>Remo</td>
+                        <td>32</td><td>38</td><td>7</td><td>11</td><td>20</td>
+                        <td>42</td><td>67</td><td>-25</td>
+                    </tr>
+                    <tr class="linha-rebaixamento">
+                        <td class="posicao">20º</td>
+                        <td>Chapecoense</td>
+                        <td>25</td><td>38</td><td>5</td><td>10</td><td>23</td>
+                        <td>37</td><td>74</td><td>-37</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+        <div class="mt-3">
+            <small class="text-muted">
+                Pts: Pontos | J: Jogos | V: Vitórias | E: Empates |
+                D: Derrotas | GP: Gols pró | GC: Gols contra |
+                SG: Saldo de gols.
+            </small>
+        </div>
+
+        <div class="d-flex flex-wrap gap-3 mt-3">
+            <span>
+                <span class="badge bg-dark">Corinthians</span>
+                Posição do Timão
+            </span>
+
+            <span>
+                <span class="badge bg-danger">Rebaixamento</span>
+                Zona da Série B
+            </span>
+        </div>
+
+        <p class="text-muted mt-3 mb-0">
+            Fonte: Confederação Brasileira de Futebol (CBF).
+        </p>
+
+    </section>
+
+    <!-- DESTAQUE -->
+    <section class="destaque text-center mb-5">
+
+        <h2 class="fw-bold">2012: um ano inesquecível</h2>
+
+        <p class="mt-3">
+            O Corinthians conquistou a Libertadores de forma invicta
+            e encerrou a temporada com o título mundial,
+            vencendo o Chelsea por 1 a 0.
+        </p>
+
+        <button class="btn btn-light mt-2"
+            data-bs-toggle="modal"
+            data-bs-target="#modal2012">
+            Relembrar a conquista
+        </button>
+
+    </section>
+
+    <!-- MODAL DOS BOTÕES SAIBA MAIS -->
+    <div class="modal fade" id="modalConquista" tabindex="-1"
+        aria-labelledby="tituloModalConquista" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tituloModalConquista">
+                        Conheça a conquista
+                    </h5>
+
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar">
+                    </button>
+                </div>
+
+                <div class="modal-body" id="textoModalConquista">
+                    Informações sobre a conquista.
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-dark"
+                        data-bs-dismiss="modal">
+                        Fechar
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- MODAL 2012 -->
+    <div class="modal fade" id="modal2012" tabindex="-1"
+        aria-labelledby="tituloModal2012" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tituloModal2012">
+                        Mundial de 2012
+                    </h5>
+
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fechar">
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    Em 16 de dezembro de 2012, o Corinthians venceu
+                    o Chelsea por 1 a 0, com gol de Paolo Guerrero,
+                    e conquistou seu segundo título mundial.
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-dark"
+                        data-bs-dismiss="modal">
+                        Fechar
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- NAVEGAÇÃO ENTRE PÁGINAS -->
+    <section class="text-center mt-5">
+
+        <h3 class="mb-3">Continue explorando</h3>
+
+        <div class="btn-group" role="group">
+            <a href="index.html" class="btn btn-dark">Início</a>
+            <a href="idolos.html" class="btn btn-outline-dark">Ídolos</a>
+            <a href="galeria.html" class="btn btn-outline-dark">Galeria</a>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- RODAPÉ -->
+<footer>
+    <p class="mb-0">© 2026 Fiel Torcida - Todos os direitos reservados.</p>
+    <p class="mb-0">Vai, Corinthians!</p>
+</footer>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Ativar Tooltips
+    const tooltips = document.querySelectorAll('[data-bs-title]');
+
+    tooltips.forEach(elemento => {
+        new bootstrap.Tooltip(elemento);
+    });
+
+    // Atualizar o conteúdo do modal de acordo com o botão clicado
+    const modalConquista = document.getElementById('modalConquista');
+
+    modalConquista.addEventListener('show.bs.modal', function (event) {
+        const botao = event.relatedTarget;
+
+        const titulo = botao.getAttribute('data-titulo');
+        const texto = botao.getAttribute('data-texto');
+
+        document.getElementById('tituloModalConquista').textContent = titulo;
+        document.getElementById('textoModalConquista').textContent = texto;
+    });
+</script>
+
+</body>
+</html>

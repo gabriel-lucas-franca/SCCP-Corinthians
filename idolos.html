@@ -1,0 +1,558 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ídolos | Fiel Torcida</title>
+
+    <link rel="icon" href="img/icon_cor.png">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS do projeto -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            background-color: #f4f4f4;
+            color: #171717;
+        }
+
+        .navbar {
+            background-color: #111;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+        }
+
+        .page-header {
+            background:
+                linear-gradient(rgba(0, 0, 0, .78), rgba(0, 0, 0, .78)),
+                url("img/corinthians-banner.jfif") center/cover;
+            color: white;
+            padding: 90px 20px;
+            text-align: center;
+        }
+
+        .titulo-secao {
+            border-left: 5px solid #111;
+            padding-left: 12px;
+            font-weight: bold;
+        }
+
+        .card {
+            height: 100%;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .card img {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .periodo {
+            font-size: 13px;
+            color: #666;
+            font-weight: bold;
+        }
+
+        .destaque {
+            background-color: #171717;
+            color: white;
+            border-radius: 10px;
+            padding: 35px;
+        }
+
+        footer {
+            background-color: #111;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">FIEL TORCIDA</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false"
+                aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Início</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre.html">Sobre</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="socio.html">Sócio-torcedor</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#"
+                            role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Explore o Timão
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a class="dropdown-item" href="titulos.html">Títulos</a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item active" href="idolos.html">Ídolos</a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="galeria.html">Galeria</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+                <div class="btn-group ms-lg-3" role="group">
+                    <a href="index.html" class="btn btn-outline-light btn-sm">
+                        Início
+                    </a>
+
+                    <a href="socio.html" class="btn btn-light btn-sm">
+                        Seja Fiel
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- CABEÇALHO -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Ídolos do Timão</h1>
+
+            <p class="lead">
+                Jogadores que marcaram gerações e fizeram história com a camisa alvinegra.
+            </p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <!-- INTRODUÇÃO -->
+        <section class="mb-5">
+
+            <h2 class="titulo-secao mb-3">Ídolos eternizados na história</h2>
+
+            <p>
+                Ao longo de sua trajetória, o Corinthians contou com grandes
+                jogadores que conquistaram a admiração da torcida.
+                Com talento, dedicação e personalidade, esses atletas
+                ajudaram a construir a identidade do clube.
+            </p>
+
+            <p>
+                Conheça alguns dos nomes que fizeram história vestindo
+                o manto do Sport Club Corinthians Paulista.
+            </p>
+
+        </section>
+
+        <!-- CARDS DOS ÍDOLOS -->
+        <section class="mb-5">
+
+            <h2 class="titulo-secao mb-4">Grandes nomes do Corinthians</h2>
+
+            <div class="row g-4">
+
+                <!-- SÓCRATES -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm">
+
+                        <img src="img/socrates01.webp"
+                            class="card-img-top" alt="Sócrates">
+
+                        <div class="card-body">
+
+                            <span class="periodo">1978 – 1984</span>
+
+                            <h5 class="card-title mt-2">Sócrates</h5>
+
+                            <p class="card-text">
+                                Um dos maiores símbolos da história corinthiana.
+                                Foi um dos líderes da Democracia Corinthiana
+                                e ficou conhecido por sua inteligência e liderança.
+                            </p>
+
+                            <button class="btn btn-dark"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalIdolo"
+                                data-titulo="Sócrates"
+                                data-texto="Sócrates Brasileiro Sampaio de Souza Vieira de Oliveira, conhecido como Doutor Sócrates, atuou no Corinthians entre 1978 e 1984. Foi um dos principais líderes da Democracia Corinthiana, movimento que marcou a história do clube e do futebol brasileiro. Sua inteligência, liderança e participação dentro e fora de campo fizeram dele um dos maiores ídolos da Fiel.">
+                                Conhecer
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIVELINO -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm">
+
+                        <img src="img/rivelino01.jpg"
+                            class="card-img-top" alt="Rivelino">
+
+                        <div class="card-body">
+
+                            <span class="periodo">1965 – 1974</span>
+
+                            <h5 class="card-title mt-2">Rivelino</h5>
+
+                            <p class="card-text">
+                                Um jogador de técnica extraordinária,
+                                conhecido pelo potente chute e pelos
+                                dribles que encantavam os torcedores.
+                            </p>
+
+                            <button class="btn btn-dark"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalIdolo"
+                                data-titulo="Rivelino"
+                                data-texto="Roberto Rivellino defendeu o Corinthians entre 1965 e 1974. Conhecido por sua habilidade, pelos dribles e pelo famoso chute forte, tornou-se um dos grandes jogadores de sua geração. Mesmo sem conquistar títulos importantes pelo clube, deixou uma marca significativa na história corinthiana e no coração da torcida.">
+                                Conhecer
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MARCELINHO CARIOCA -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm">
+
+                        <img src="img/marcelinho01.jpg"
+                            class="card-img-top" alt="Marcelinho Carioca">
+
+                        <div class="card-body">
+
+                            <span class="periodo">1994 – 1997, 1998 – 2001 e 2006</span>
+
+                            <h5 class="card-title mt-2">Marcelinho Carioca</h5>
+
+                            <p class="card-text">
+                                Conhecido como Pé de Anjo, marcou época
+                                com suas cobranças de falta e sua
+                                habilidade dentro de campo.
+                            </p>
+
+                            <button class="btn btn-dark"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalIdolo"
+                                data-titulo="Marcelinho Carioca"
+                                data-texto="Marcelinho Carioca ficou conhecido como Pé de Anjo por sua precisão nas cobranças de falta. Teve passagens marcantes pelo Corinthians e participou de conquistas importantes, incluindo títulos brasileiros e mundiais. Sua técnica, personalidade e identificação com a torcida fizeram dele um dos maiores ídolos do clube.">
+                                Conhecer
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CÁSSIO -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm">
+
+                        <img src="img/cassio01.jpg"
+                            class="card-img-top" alt="Cássio">
+
+                        <div class="card-body">
+
+                            <span class="periodo">2012 – 2024</span>
+
+                            <h5 class="card-title mt-2">Cássio</h5>
+
+                            <p class="card-text">
+                                Goleiro histórico do Corinthians,
+                                foi protagonista nas conquistas da
+                                Libertadores e do Mundial de Clubes de 2012.
+                            </p>
+
+                            <button class="btn btn-dark"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalIdolo"
+                                data-titulo="Cássio"
+                                data-texto="Cássio chegou ao Corinthians em 2012 e rapidamente se tornou uma referência no gol. Foi um dos grandes destaques da campanha da Libertadores e do Mundial de Clubes daquele ano, especialmente na final contra o Chelsea. Ao longo de sua passagem, conquistou diversos títulos e se tornou um dos jogadores mais importantes da história recente do clube.">
+                                Conhecer
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- NETO -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm">
+
+                        <img src="img/neto01.webp"
+                            class="card-img-top" alt="Neto">
+
+                        <div class="card-body">
+
+                            <span class="periodo">1989 – 1993</span>
+
+                            <h5 class="card-title mt-2">Neto</h5>
+
+                            <p class="card-text">
+                                Um dos grandes nomes da conquista do
+                                primeiro Campeonato Brasileiro do
+                                Corinthians, em 1990.
+                            </p>
+
+                            <button class="btn btn-dark"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalIdolo"
+                                data-titulo="Neto"
+                                data-texto="José Ferreira Neto, conhecido como Neto, foi um dos principais jogadores do Corinthians no início da década de 1990. Teve papel fundamental na conquista do primeiro Campeonato Brasileiro do clube, em 1990. Ficou conhecido por sua liderança, personalidade e qualidade nas cobranças de falta.">
+                                Conhecer
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RONALDO FENÔMENO -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm">
+
+                        <img src="img/ronaldo01.jpg"
+                            class="card-img-top" alt="Ronaldo Fenômeno">
+
+                        <div class="card-body">
+
+                            <span class="periodo">2009 – 2011</span>
+
+                            <h5 class="card-title mt-2">Ronaldo Fenômeno</h5>
+
+                            <p class="card-text">
+                                Sua passagem pelo Corinthians marcou
+                                o futebol brasileiro e foi importante
+                                para as conquistas de 2009.
+                            </p>
+
+                            <button class="btn btn-dark"
+                                data-bs-toggle="modal"
+                                data-bs-target="#modalIdolo"
+                                data-titulo="Ronaldo Fenômeno"
+                                data-texto="Ronaldo Fenômeno chegou ao Corinthians em 2009 e teve uma passagem marcante pelo clube. Foi decisivo nas conquistas do Campeonato Paulista e da Copa do Brasil naquele ano. Sua contratação teve grande repercussão no futebol brasileiro e aproximou ainda mais o clube de sua torcida.">
+                                Conhecer
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- DESTAQUE -->
+        <section class="destaque text-center mb-5">
+
+            <h2 class="fw-bold">A história continua</h2>
+
+            <p class="mt-3">
+                Cada geração tem seus ídolos, suas conquistas
+                e seus momentos inesquecíveis.
+                A história do Corinthians é construída por jogadores
+                e torcedores que carregam essa paixão.
+            </p>
+
+            <button class="btn btn-light mt-2"
+                data-bs-toggle="modal" data-bs-target="#modalHistoria">
+                Saiba mais
+            </button>
+
+        </section>
+
+        <!-- MODAL DINÂMICO DOS ÍDOLOS -->
+        <div class="modal fade" id="modalIdolo" tabindex="-1"
+            aria-labelledby="tituloModalIdolo" aria-hidden="true">
+
+            <div class="modal-dialog modal-dialog-centered">
+
+                <div class="modal-content">
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title" id="tituloModalIdolo">
+                            Conheça o ídolo
+                        </h5>
+
+                        <button type="button" class="btn-close"
+                            data-bs-dismiss="modal" aria-label="Fechar">
+                        </button>
+
+                    </div>
+
+                    <div class="modal-body" id="textoModalIdolo">
+                        Informações sobre o jogador.
+                    </div>
+
+                    <div class="modal-footer">
+
+                        <button type="button" class="btn btn-dark"
+                            data-bs-dismiss="modal">
+                            Fechar
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- MODAL DA HISTÓRIA -->
+        <div class="modal fade" id="modalHistoria" tabindex="-1"
+            aria-labelledby="tituloModalHistoria" aria-hidden="true">
+
+            <div class="modal-dialog modal-dialog-centered">
+
+                <div class="modal-content">
+
+                    <div class="modal-header">
+
+                        <h5 class="modal-title" id="tituloModalHistoria">
+                            A força dos ídolos
+                        </h5>
+
+                        <button type="button" class="btn-close"
+                            data-bs-dismiss="modal" aria-label="Fechar">
+                        </button>
+
+                    </div>
+
+                    <div class="modal-body">
+                        Os ídolos representam a história e a identidade
+                        do Corinthians. Suas conquistas e momentos
+                        marcantes permanecem vivos na memória da Fiel.
+                        Cada geração contribui para manter viva a paixão
+                        pelo manto alvinegro.
+                    </div>
+
+                    <div class="modal-footer">
+
+                        <button type="button" class="btn btn-dark"
+                            data-bs-dismiss="modal">
+                            Fechar
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- PROGRESS BAR -->
+        <section class="mb-5">
+
+            <h2 class="titulo-secao mb-3">A paixão da Fiel</h2>
+
+            <p>
+                O legado dos grandes jogadores continua presente
+                na memória dos torcedores.
+            </p>
+
+            <div class="progress" role="progressbar"
+                aria-label="Legado dos ídolos"
+                aria-valuenow="100" aria-valuemin="0"
+                aria-valuemax="100" style="height: 25px;">
+
+                <div class="progress-bar bg-dark progress-bar-striped"
+                    style="width: 100%;">
+                    Ídolos eternizados na história
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- NAVEGAÇÃO -->
+        <section class="text-center mt-5">
+
+            <h3 class="mb-3">Continue explorando</h3>
+
+            <div class="btn-group" role="group">
+
+                <a href="index.html" class="btn btn-dark">
+                    Início
+                </a>
+
+                <a href="titulos.html" class="btn btn-outline-dark">
+                    Títulos
+                </a>
+
+                <a href="galeria.html" class="btn btn-outline-dark">
+                    Galeria
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p class="mb-0">
+            © 2026 Fiel Torcida - Todos os direitos reservados.
+        </p>
+
+        <p class="mb-0">Vai, Corinthians!</p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript dos modais -->
+    <script>
+        const modalIdolo = document.getElementById('modalIdolo');
+
+        modalIdolo.addEventListener('show.bs.modal', function (event) {
+
+            const botao = event.relatedTarget;
+
+            const titulo = botao.getAttribute('data-titulo');
+            const texto = botao.getAttribute('data-texto');
+
+            document.getElementById('tituloModalIdolo').textContent = titulo;
+            document.getElementById('textoModalIdolo').textContent = texto;
+
+        });
+    </script>
+
+</body>
+</html>

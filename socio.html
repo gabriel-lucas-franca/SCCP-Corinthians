@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sócio-torcedor | Fiel Torcida</title>
+  <link rel="icon" href="img/icon_cor.png" type="image/png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.9 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .navbar-fiel {
+      background-color: #111;
+    }
+
+    .navbar-fiel .navbar-brand,
+    .navbar-fiel .nav-link {
+      color: white;
+    }
+
+    .navbar-fiel .nav-link:hover,
+    .navbar-fiel .navbar-brand:hover {
+      color: #bbb;
+    }
+
+    .navbar-fiel .nav-link.active {
+      color: #fff !important;
+    }
+
+    .navbar-fiel .dropdown-menu {
+      background-color: #222;
+    }
+
+    .navbar-fiel .dropdown-item {
+      color: white;
+    }
+
+    .navbar-fiel .dropdown-item:hover {
+      background-color: #444;
+      color: white;
+    }
+
+    .navbar-toggler {
+      border-color: white;
+    }
+
+    .navbar-toggler-icon {
+      filter: invert(1);
+    }
+
+    .links-n2 {
+      margin: 20px 0;
+      text-align: center;
+    }
+
+    .links-n2 .btn {
+      margin: 4px;
+    }
+
+    .destaque-plano {
+      border: 2px solid #111;
+    }
+
+    .botao-formulario {
+      background-color: #111;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .botao-formulario:hover {
+      background-color: #444;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="pagina" id="topo">
+
+    <!-- MENU BOOTSTRAP -->
+    <nav class="navbar navbar-expand-lg navbar-fiel">
+      <div class="container-fluid">
+
+        <a class="navbar-brand fw-bold" href="index.html">FIEL TORCIDA</a>
+
+        <button class="navbar-toggler" type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal"
+          aria-expanded="false"
+          aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Início</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="sobre.html">História</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="socio.html">Sócio-torcedor</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#"
+                role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Explore o Timão
+              </a>
+
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="titulos.html">Títulos</a></li>
+                <li><a class="dropdown-item" href="idolos.html">Ídolos</a></li>
+                <li><a class="dropdown-item" href="galeria.html">Galeria</a></li>
+              </ul>
+            </li>
+
+          </ul>
+
+          <div class="btn-group ms-lg-3" role="group" aria-label="Acesso rápido">
+            <a href="index.html" class="btn btn-outline-light btn-sm">Início</a>
+            <a href="socio.html" class="btn btn-light btn-sm">Seja Fiel</a>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+
+    <main>
+
+      <section class="abertura abertura-lado">
+        <div class="abertura-texto">
+          <h1>Seja sócio-torcedor</h1>
+          <p class="texto-destaque">
+            Entre para a <strong>Fiel</strong> e acompanhe o <em>Timão</em> de perto.
+            Veja os planos e preencha o formulário.
+          </p>
+        </div>
+        <img class="escudo" src="img/escudo.png" alt="Escudo do Corinthians">
+      </section>
+
+      <!-- PLANOS -->
+      <section id="planos">
+        <h2>Planos</h2>
+
+        <div class="tabela-rolavel">
+          <table class="tabela-titulos">
+            <thead>
+              <tr>
+                <th>Plano</th>
+                <th>Descrição</th>
+                <th>O que inclui</th>
+                <th>Valor mensal</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Básico</td>
+                <td>Para quem quer fazer parte da Fiel e acompanhar o clube de perto.</td>
+                <td>Carteirinha digital e newsletter com as novidades do Timão.</td>
+                <td>R$ 70,00</td>
+              </tr>
+
+              <tr>
+                <td>Intermediário</td>
+                <td>Para o torcedor que gosta de vestir o manto e apoiar o clube.</td>
+                <td>Tudo do Básico, mais desconto nos produtos da loja oficial.</td>
+                <td>R$ 120,00</td>
+              </tr>
+
+              <tr>
+                <td>Premium</td>
+                <td>Para o torcedor que não perde um jogo e quer o melhor acesso.</td>
+                <td>Tudo do Intermediário, mais prioridade na compra de ingressos.</td>
+                <td>R$ 300,00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="links-n2">
+          <a href="#formulario" class="btn btn-dark">Escolher meu plano</a>
+        </div>
+      </section>
+
+      <!-- FORMULÁRIO -->
+      <section id="formulario">
+        <h2>Formulário de inscrição</h2>
+
+        <form id="form-socio" class="formulario" action="#" method="post">
+
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" required>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="cpf">CPF</label>
+          <input type="text" id="cpf" name="cpf"
+            placeholder="000.000.000-00"
+            maxlength="14"
+            inputmode="numeric"
+            required>
+          <span class="erro" id="erro-cpf"></span>
+
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone"
+            placeholder="(68) 99999-9999"
+            maxlength="15"
+            inputmode="numeric"
+            required>
+          <span class="erro" id="erro-telefone"></span>
+
+          <label for="nascimento">Data de nascimento</label>
+          <input type="date" id="nascimento" name="nascimento" required>
+
+          <label for="plano">Escolha seu plano</label>
+          <select id="plano" name="plano">
+            <option value="basico">Plano Básico - R$ 70,00</option>
+            <option value="intermediario">Plano Intermediário - R$ 120,00</option>
+            <option value="premium">Plano Premium - R$ 300,00</option>
+          </select>
+
+          <label for="mensagem">Por que você é Fiel?</label>
+          <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+          <button class="botao-formulario" type="submit">
+            Quero ser sócio
+          </button>
+        </form>
+
+        <!-- Mensagem exibida após o envio -->
+        <p id="mensagem-sucesso" class="sucesso" hidden></p>
+      </section>
+
+      <!-- PARCEIRO -->
+      <section id="parceiro">
+        <h2>Parceiro do clube</h2>
+
+        <iframe class="iframe-propaganda"
+          title="Propaganda de exemplo"
+          height="200"
+          srcdoc="&lt;body style='margin:0;font-family:Arial,sans-serif;background:#000;color:#fff;text-align:center;padding:30px'&gt;
+                  &lt;h2 style='margin:0 0 10px'&gt;Loja da Fiel&lt;/h2&gt;
+                  &lt;p&gt;Camisas, bonés e acessórios com até 30% de desconto!&lt;/p&gt;
+                  &lt;p style='color:#f5a623'&gt;&lt;strong&gt;Propaganda de exemplo&lt;/strong&gt;&lt;/p&gt;
+                  &lt;/body&gt;">
+        </iframe>
+      </section>
+
+      <!-- LINKS PARA OUTRAS PÁGINAS -->
+      <div class="links-n2">
+        <a href="sobre.html" class="btn btn-dark">História do Corinthians</a>
+        <a href="titulos.html" class="btn btn-dark">Títulos</a>
+        <a href="idolos.html" class="btn btn-dark">Ídolos</a>
+        <a href="galeria.html" class="btn btn-dark">Galeria</a>
+      </div>
+
+      <p class="texto-centralizado">
+        <a class="link-especial" href="sobre.html">&larr; Voltar para História</a>
+      </p>
+
+      <p class="texto-centralizado">
+        <a class="link-especial" href="index.html">&larr; Voltar para o início</a>
+      </p>
+
+    </main>
+
+    <footer class="rodape">
+      <p><a href="#topo">&uarr; Voltar ao topo</a></p>
+      <p>Site criado por Gabriel para fins educacionais, sem vínculo oficial com o clube.</p>
+      <p>&copy; 2026 Gabriel</p>
+    </footer>
+
+  </div>
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JavaScript original: mantém as funções do formulário -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>

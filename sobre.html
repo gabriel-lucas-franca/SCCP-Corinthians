@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>História | Fiel Torcida</title>
+  <link rel="icon" href="img/icon_cor.png" type="image/png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.9 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .navbar-fiel {
+      background-color: #111;
+    }
+
+    .navbar-fiel .navbar-brand,
+    .navbar-fiel .nav-link {
+      color: white;
+    }
+
+    .navbar-fiel .nav-link:hover,
+    .navbar-fiel .navbar-brand:hover {
+      color: #bbb;
+    }
+
+    .navbar-fiel .nav-link.active {
+      color: #fff !important;
+    }
+
+    .navbar-fiel .dropdown-menu {
+      background-color: #222;
+    }
+
+    .navbar-fiel .dropdown-item {
+      color: white;
+    }
+
+    .navbar-fiel .dropdown-item:hover {
+      background-color: #444;
+      color: white;
+    }
+
+    .navbar-toggler {
+      border-color: white;
+    }
+
+    .navbar-toggler-icon {
+      filter: invert(1);
+    }
+
+    .links-n2 {
+      margin: 20px 0;
+      text-align: center;
+    }
+
+    .links-n2 .btn {
+      margin: 4px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="pagina" id="topo">
+
+    <!-- MENU BOOTSTRAP -->
+    <nav class="navbar navbar-expand-lg navbar-fiel">
+      <div class="container-fluid">
+
+        <a class="navbar-brand fw-bold" href="index.html">FIEL TORCIDA</a>
+
+        <button class="navbar-toggler" type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal"
+          aria-expanded="false"
+          aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Início</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="sobre.html">História</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="socio.html">Sócio-torcedor</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#"
+                role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Explore o Timão
+              </a>
+
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="titulos.html">Títulos</a></li>
+                <li><a class="dropdown-item" href="idolos.html">Ídolos</a></li>
+                <li><a class="dropdown-item" href="galeria.html">Galeria</a></li>
+              </ul>
+            </li>
+
+          </ul>
+
+          <div class="btn-group ms-lg-3" role="group" aria-label="Acesso rápido">
+            <a href="index.html" class="btn btn-outline-light btn-sm">Início</a>
+            <a href="socio.html" class="btn btn-light btn-sm">Seja Fiel</a>
+          </div>
+
+        </div>
+      </div>
+    </nav>
+
+    <main>
+
+      <section class="abertura abertura-lado">
+        <div class="abertura-texto">
+          <h1>A história do Timão</h1>
+          <p class="texto-destaque">
+            Do Bom Retiro para o <em>mundo</em>: conheça a trajetória de um
+            clube feito pelo <strong>povo</strong>.
+          </p>
+        </div>
+        <img class="escudo" src="img/escudo.png" alt="Escudo do Corinthians">
+      </section>
+
+      <svg class="divisor-svg" width="300" height="40" viewBox="0 0 300 40" role="img" aria-label="Linha decorativa com três estrelas">
+        <line x1="0" y1="20" x2="110" y2="20" stroke="#000000" stroke-width="3"/>
+        <polygon points="150,5 156,17 170,18 160,27 163,40 150,33 137,40 140,27 130,18 144,17" fill="#000000"/>
+        <polygon points="120,15 123,21 130,22 125,27 126,33 120,30 114,33 115,27 110,22 117,21" fill="#555555"/>
+        <polygon points="180,15 183,21 190,22 185,27 186,33 180,30 174,33 175,27 170,22 177,21" fill="#555555"/>
+        <line x1="190" y1="20" x2="300" y2="20" stroke="#000000" stroke-width="3"/>
+      </svg>
+
+      <section id="origem">
+        <h2>Origem</h2>
+
+        <figure class="img-direita">
+          <img src="img/foto_historica.jpg" alt="Foto histórica do Corinthians">
+          <figcaption>Imagem histórica do clube</figcaption>
+        </figure>
+
+        <p class="texto-justificado">
+          O Sport Club Corinthians Paulista nasceu em <strong>1º de setembro de 1910</strong>,
+          no bairro do <strong>Bom Retiro</strong>, em São Paulo. A ideia era criar um
+          clube <em>do povo</em>, aberto aos trabalhadores, numa época em que o futebol
+          era visto como esporte da elite.
+        </p>
+
+        <h3>Os fundadores</h3>
+        <ul>
+          <li>Joaquim Ambrósio</li>
+          <li>Anselmo Corrêa</li>
+          <li>Antônio Pereira</li>
+          <li>Rafael Perrone</li>
+          <li>Carlos Silva</li>
+        </ul>
+
+        <p class="texto-justificado">
+          O primeiro presidente foi <strong>Miguel Battaglia</strong>, alfaiate, que
+          defendia que o Corinthians seria o time do povo e feito pelo próprio povo.
+        </p>
+
+        <h3>Um clube com identidade</h3>
+        <p class="texto-justificado">
+          O nome veio do <em>Corinthian</em>, time amador inglês que visitou o Brasil
+          em 1910 e impressionou os fundadores. Em 1929, o clube ganhou o
+          <strong>Mosqueteiro</strong> como mascote, criado pelo jornalista Thomaz Mazzoni
+          para homenagear a bravura dos jogadores. Saiba mais no
+          <a class="link-especial" href="https://pt.wikipedia.org/wiki/Sport_Club_Corinthians_Paulista" target="_blank" rel="noopener">artigo da Wikipédia</a>.
+        </p>
+      </section>
+
+      <section id="porques">
+        <h2>Por que...?</h2>
+
+        <div class="grade">
+          <article class="card">
+            <h3>Por que Corinthians?</h3>
+            <p>O nome homenageia o Corinthian, time amador inglês que fez excursão pelo Brasil em 1910. Os fundadores admiraram o futebol e o espírito esportivo dos ingleses.</p>
+          </article>
+
+          <article class="card">
+            <h3>Por que preto e branco?</h3>
+            <p>O primeiro uniforme era bege com detalhes pretos, mas desbotava com facilidade. Em 1916, o branco passou a predominar, com o preto nos detalhes, e o alvinegro virou símbolo do clube.</p>
+          </article>
+
+          <article class="card">
+            <h3>Por que esse escudo?</h3>
+            <p>O escudo mudou ao longo dos anos. Em 1912 tinha as iniciais CP, e desde 1919 traz a bandeira do estado de São Paulo, o nome do clube e a data de fundação. A âncora e os remos também inspiram uma das teorias do apelido Timão.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="uniformes">
+        <h2>Do primeiro uniforme ao atual</h2>
+
+        <div class="duas-fotos">
+          <figure>
+            <img src="img/uni-ant.jfif" alt="Primeiro uniforme do Corinthians, bege com detalhes pretos">
+            <figcaption>Primeiro uniforme: bege com detalhes pretos</figcaption>
+          </figure>
+
+          <figure>
+            <img src="img/uni-atual.jfif" alt="Uniforme atual do Corinthians">
+            <figcaption>Uniforme atual</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="linha-do-tempo">
+        <h2>Linha do tempo</h2>
+        <ol class="lista-tempo">
+          <li><strong>1910:</strong> fundação do clube no Bom Retiro.</li>
+          <li><strong>1914:</strong> primeiro título do Campeonato Paulista.</li>
+          <li><strong>1929:</strong> nasce o mascote Mosqueteiro.</li>
+          <li><strong>1976:</strong> a Fiel invade o Maracanã na semifinal do Campeonato Brasileiro contra o Fluminense.</li>
+          <li><strong>1977:</strong> fim do longo jejum de títulos, com a conquista do Paulistão.</li>
+          <li><strong>Anos 1980:</strong> surge a Democracia Corinthiana, liderada por jogadores como Sócrates.</li>
+          <li><strong>1990:</strong> primeiro título do Campeonato Brasileiro.</li>
+          <li><strong>1995:</strong> primeiro título da Copa do Brasil.</li>
+          <li><strong>2000:</strong> primeiro título do Mundial de Clubes da FIFA.</li>
+          <li><strong>2007 e 2008:</strong> rebaixamento à Série B e título da Série B no ano seguinte.</li>
+          <li><strong>2012:</strong> campeão da Libertadores e do Mundial de Clubes.</li>
+          <li><strong>2014:</strong> inauguração da Neo Química Arena, em Itaquera.</li>
+          <li><strong>2025:</strong> quarto título da Copa do Brasil.</li>
+        </ol>
+      </section>
+
+      <section id="torcida">
+        <h2>A Fiel Torcida</h2>
+
+        <div class="grade">
+          <article class="card">
+            <img src="img/time-povo.jpg" alt="Torcida do Corinthians lotando a arquibancada">
+            <h3>Paixão do povo</h3>
+            <p>A Fiel é uma das maiores torcidas do Brasil e acompanha o time em casa e fora dela, nos bons e nos maus momentos.</p>
+          </article>
+
+          <article class="card">
+            <img src="img/invasao.jpg" alt="Torcida do Corinthians no Maracanã em 1976">
+            <h3>Invasão de 1976</h3>
+            <p>Em 1976, milhares de corintianos viajaram ao Rio de Janeiro e lotaram o Maracanã na semifinal contra o Fluminense, num dos episódios mais lembrados da torcida.</p>
+          </article>
+
+          <article class="card">
+            <img class="img-inteira" src="img/rivais.jpg" alt="Clássico entre Corinthians e rival">
+            <h3>Rivalidades</h3>
+            <p>Os clássicos mais famosos são o Dérbi, contra o Palmeiras, e o Majestoso, contra o São Paulo. A torcida organizada mais conhecida é a Gaviões da Fiel, fundada em 1969.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="titulos">
+        <h2>Principais títulos</h2>
+
+        <div class="tabela-rolavel">
+          <table class="tabela-titulos">
+            <thead>
+              <tr>
+                <th>Competição</th>
+                <th>Quantidade</th>
+                <th>Anos</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Mundial de Clubes da FIFA</td>
+                <td>2</td>
+                <td>2000 e 2012</td>
+              </tr>
+
+              <tr>
+                <td>Copa Libertadores</td>
+                <td>1</td>
+                <td>2012</td>
+              </tr>
+
+              <tr>
+                <td>Recopa Sul-Americana</td>
+                <td>1</td>
+                <td>2013</td>
+              </tr>
+
+              <tr>
+                <td>Campeonato Brasileiro</td>
+                <td>7</td>
+                <td>1990, 1998, 1999, 2005, 2011, 2015 e 2017</td>
+              </tr>
+
+              <tr>
+                <td>Copa do Brasil</td>
+                <td>4</td>
+                <td>1995, 2002, 2009 e 2025</td>
+              </tr>
+
+              <tr>
+                <td>Campeonato Paulista</td>
+                <td>31</td>
+                <td>O maior campeão do estado, com o título mais recente em 2025</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="links-n2">
+          <a href="titulos.html" class="btn btn-dark">Ver página de títulos</a>
+        </div>
+      </section>
+
+      <section id="casa">
+        <h2>A casa do Timão</h2>
+
+        <div class="grade">
+          <article class="card">
+            <h3>Parque São Jorge</h3>
+            <p>É a sede social e histórica do clube, no bairro do Tatuapé, em São Paulo. Foi por muitos anos a casa do Corinthians e continua sendo o coração da vida social do clube.</p>
+          </article>
+
+          <article class="card">
+            <h3>Neo Química Arena</h3>
+            <p>Inaugurada em 2014, em Itaquera, recebeu o jogo de abertura da Copa do Mundo daquele ano. Tem cerca de 49 mil lugares e é onde o time joga como mandante.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="ficha">
+        <h2>Ficha do clube</h2>
+        <h3>Dados gerais</h3>
+
+        <figure class="img-esquerda">
+          <img src="img/arena.jfif" alt="Neo Química Arena, estádio do Corinthians">
+          <figcaption>Neo Química Arena</figcaption>
+        </figure>
+
+        <h4>Estádio</h4>
+        <p>Neo Química Arena.</p>
+
+        <h5>Localização</h5>
+        <p>
+          Itaquera, São Paulo.
+          <a class="link-especial" href="https://www.google.com/maps/search/?api=1&query=Neo+Qu%C3%ADmica+Arena+S%C3%A3o+Paulo" target="_blank" rel="noopener">Ver no Google Maps</a>
+        </p>
+
+        <h6>Sport Club Corinthians Paulista, fundado em 1910.</h6>
+      </section>
+
+      <section id="curiosidades">
+        <h2>Curiosidades</h2>
+
+        <div class="grade">
+          <article class="card">
+            <h3>Apelido</h3>
+            <p>O clube é chamado carinhosamente de Timão. Uma das teorias diz que o nome vem do escudo, que tem uma âncora e dois remos e lembra o timão de um navio.</p>
+          </article>
+
+          <article class="card">
+            <h3>Torcida</h3>
+            <p>A torcida é conhecida como a Fiel e é uma das maiores do país, com torcedores espalhados pelo Brasil.</p>
+          </article>
+
+          <article class="card">
+            <h3>Hino</h3>
+            <p>O hino do clube é cantado pela Fiel nas arquibancadas. Ouça no <a class="link-especial" href="https://www.corinthians.com.br" target="_blank" rel="noopener">site oficial</a>.</p>
+          </article>
+        </div>
+      </section>
+
+      <div class="botao-div">
+        <a href="socio.html">Quero ser sócio-torcedor</a>
+      </div>
+
+      <div class="links-n2">
+        <a href="galeria.html" class="btn btn-dark">Visitar galeria</a>
+        <a href="idolos.html" class="btn btn-dark">Conhecer os ídolos</a>
+        <a href="titulos.html" class="btn btn-dark">Ver títulos</a>
+      </div>
+
+      <p class="texto-centralizado">
+        <a class="link-especial" href="index.html">&larr; Voltar para o início</a>
+      </p>
+
+    </main>
+
+    <footer class="rodape">
+      <p><a href="#topo">&uarr; Voltar ao topo</a></p>
+      <p>Site criado por Gabriel para fins educacionais, sem vínculo oficial com o clube.</p>
+      <p>&copy; 2026 Gabriel</p>
+    </footer>
+
+  </div>
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JavaScript original -->
+  <script src="js/script.js?v=3"></script>
+
+</body>
+</html>
